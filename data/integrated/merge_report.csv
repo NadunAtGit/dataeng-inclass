@@ -1,0 +1,5 @@
+metric,value
+input_rows,356769
+cross_file_duplicate_transaction_ids_removed,0
+merged_rows,356769
+merged_columns,11

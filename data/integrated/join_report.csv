@@ -1,0 +1,7 @@
+metric,value
+sales_rows_before_join,356769
+integrated_rows,356769
+unmatched_customers,0
+unmatched_products,0
+unmatched_stores,0
+final_columns,20

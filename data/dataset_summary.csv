@@ -1,0 +1,7 @@
+File,Rows,Purpose / Intentional Issues
+customers.csv,50000,Customer master; missing names/cities and inconsistent gender/city values
+products.csv,1000,Product master; inconsistent category labels
+stores.csv,25,Store master
+sales_january_2026.csv,120600,"120,000 base transactions + duplicate records; missing values, invalid ProductIDs, inconsistent dates"
+sales_february_2026.csv,120600,"120,000 base transactions + duplicate records; missing values, invalid ProductIDs, inconsistent dates"
+sales_march_2026.csv,120600,"120,000 base transactions + duplicate records; missing values, invalid ProductIDs, inconsistent dates"

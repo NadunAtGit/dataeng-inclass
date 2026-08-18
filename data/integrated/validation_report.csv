@@ -1,0 +1,7 @@
+check,value,passed
+dataset_not_empty,356769,True
+duplicate_transaction_ids,0,True
+missing_required_values,0,True
+quantity_must_be_positive,0,True
+unitprice_must_be_positive,0,True
+revenue_formula_mismatch,0,True

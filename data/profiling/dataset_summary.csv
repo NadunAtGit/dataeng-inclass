@@ -1,0 +1,8 @@
+dataset,rows,columns,duplicate_rows,column_names
+customers.csv,50000,4,0,"CustomerID, CustomerName, Gender, City"
+dataset_summary.csv,6,3,0,"File, Rows, Purpose / Intentional Issues"
+products.csv,1000,4,0,"ProductID, ProductName, Category, StandardPrice"
+sales_february_2026.csv,120600,7,600,"TransactionID, Date, CustomerID, ProductID, StoreID, Quantity, UnitPrice"
+sales_january_2026.csv,120600,7,600,"TransactionID, Date, CustomerID, ProductID, StoreID, Quantity, UnitPrice"
+sales_march_2026.csv,120600,7,600,"TransactionID, Date, CustomerID, ProductID, StoreID, Quantity, UnitPrice"
+stores.csv,25,4,0,"StoreID, StoreName, City, Region"

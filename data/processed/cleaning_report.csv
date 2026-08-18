@@ -1,0 +1,7 @@
+dataset,rows_before,rows_after,rows_removed,exact_duplicates_removed,duplicate_transaction_ids_removed,invalid_dates_removed,wrong_month_dates_removed,missing_critical_ids_removed,invalid_customer_ids_removed,invalid_product_ids_removed,invalid_store_ids_removed,quantity_missing_before_imputation,unitprice_missing_before_imputation,remaining_missing_rows_removed,total_rows_removed
+customers.csv,50000,50000,0.0,,,,,,,,,,,,
+products.csv,1000,1000,0.0,,,,,,,,,,,,
+stores.csv,25,25,0.0,,,,,,,,,,,,
+sales_january_2026.csv,120600,118921,,600.0,0.0,0.0,0.0,720.0,0.0,359.0,0.0,1422.0,947.0,0.0,1679.0
+sales_february_2026.csv,120600,118925,,600.0,0.0,0.0,0.0,720.0,0.0,355.0,0.0,1428.0,957.0,0.0,1675.0
+sales_march_2026.csv,120600,118923,,600.0,0.0,0.0,0.0,720.0,0.0,357.0,0.0,1420.0,952.0,0.0,1677.0
